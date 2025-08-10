@@ -1,0 +1,15 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Lato', sans-serif;}
+.container {
+  min-height: 100vh;
+  /* min-width: 100vh; */
+  display:grid;
+  flex-direction: centre;
+  align-items: center;
+  justify-content: center;
+  background: #e2d4ff;
+ 
+}
